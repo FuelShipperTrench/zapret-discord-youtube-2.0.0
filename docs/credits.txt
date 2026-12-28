@@ -1,0 +1,15 @@
+FuelShipperTrench — владелец текущего репозитория
+FuelShipperTrench — издатель текущего Release
+FuelShipperTrench — владелец сайта документации
+FuelShipperTrench — стратегия general.bat
+FuelShipperTrench — стратегия general (ALT).bat
+FuelShipperTrench — стратегия general (ALT2).bat
+FuelShipperTrench — стратегия general (ALT3).bat
+FuelShipperTrench — стратегия general (ALT4).bat
+FuelShipperTrench — стратегия general (ALT5).bat
+FuelShipperTrench — стратегия general (ALT6).bat
+FuelShipperTrench — стратегия general (ALT7).bat
+FuelShipperTrench — стратегия general (ALT8).bat
+FuelShipperTrench — стратегия general (ALT9).bat
+FuelShipperTrench — стратегия general (ALT10).bat
+FuelShipperTrench — стратегия general (ALT11).bat
